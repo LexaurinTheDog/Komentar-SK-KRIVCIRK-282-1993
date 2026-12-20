@@ -6,7 +6,7 @@
 
 > Tento zákon nadobúda účinnosť 1. januárom 1994.
 
-Ustanovenie § 12 určuje deň účinnosti zákona – 1. január 1994. Zákon bol schválený 27. októbra 1993; tento dátum uvádza jeho úvodná veta. Medzi schválením a účinnosťou tak zostal priestor na prípravu povinných osôb a oprávnených osôb na uplatňovanie nárokov.
+Ustanovenie § 12 určuje deň účinnosti zákona – 1. január 1994. Zákon bol schválený 27. októbra 1993; tento dátum uvádza jeho záhlavie. Medzi schválením a účinnosťou tak zostal priestor na prípravu povinných osôb a oprávnených osôb na uplatňovanie nárokov.
 
 Deň účinnosti má v zákone výnimočne veľký hmotnoprávny význam, pretože naň nadväzuje viacero kľúčových pravidiel. Podľa § 3 ods. 1 sú povinnými osobami tie subjekty, ktoré ku dňu účinnosti vec držia. Podľa § 4 ods. 3 sa vec vydáva v stave, v akom je ku dňu účinnosti. Podľa § 5 ods. 1 začína plynúť dvanásťmesačná lehota na písomnú výzvu od účinnosti zákona. Podľa § 8 sa od účinnosti zákona uplatňuje zákaz prevodu vecí pod sankciou neplatnosti a povinnosť starostlivosti riadneho hospodára. Napokon podľa § 11 ods. 2 sa od účinnosti počíta trojročná doba, pred ktorej uplynutím nemožno vypovedať výpožičku užívateľom verejnoprospešných zariadení.
 
